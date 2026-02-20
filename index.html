@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MjExpress.Store | Tienda Oficial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">MjExpress Store</div>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Productos de calidad, compra segura</h1>
+    <p>Pedidos rápidos y atención directa por WhatsApp</p>
+    <a href="#productos" class="btn-hero">Ver productos</a>
+  </section>
+
+  <section class="productos" id="productos">
+    <h2>Nuestros Productos</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="img/producto7.jpg" alt="Producto6">
+        <h3>Polera con Capucha para Hombre - Negro</h3>
+        <p class="precio">S/50.00</p>
+        <button onclick="comprar('Producto Premium', 50.00)">Comprar por WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <img src="img/producto6.jpg" alt="Producto6">
+        <h3>Polera con Capucha para Hombre - Plomo Jaspeado</h3>
+        <p class="precio">S/50.00</p>
+        <button onclick="comprar('Producto Premium', 50.00)">Comprar por WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <img src="img/producto1.jpg" alt="Producto1">
+        <h3>Pulseras de charms</h3>
+        <p class="precio">S/20.00</p>
+        <button onclick="comprar('Producto Premium', 20.00)">Comprar por WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <img src="img/producto2.jpg" alt="Producto2">
+        <h3>pulseras de charms</h3>
+        <p class="precio">S/20.00</p>
+        <button onclick="comprar('Producto Premium', 20.00)">Comprar por WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <img src="img/producto3.jpg" alt="Producto3">
+        <h3>pulseras de charms</h3>
+        <p class="precio">S/20.00</p>
+        <button onclick="comprar('Producto Clásico', 20.00)">Comprar por WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <img src="img/producto4.jpg" alt="Producto4">
+        <h3>pulseras de charms</h3>
+        <p class="precio">S/20.00</p>
+        <button onclick="comprar('Producto Básico', 20.00)">Comprar por WhatsApp</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <h2>Atención directa</h2>
+    <p>Escríbenos y te atendemos de inmediato</p>
+    <a class="btn-wsp" href="https://wa.me/51993900220" target="_blank">WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 M.A.R.K. Store - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
